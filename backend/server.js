@@ -8,7 +8,7 @@ import orderRoutes from "./src/routes/orderRoutes.js";
 dotenv.config();
 const app = express();
 
-const allowedOrigins = (process.env.CLIENT_URL || "http://localhost:5173")
+const allowedOrigins = (process.env.CLIENT_URL || "http://localhost:5173","https://food-ordering-app-dnol-tau.vercel.app/")
   .split(",").map((origin) => origin.trim());
 
 app.use(cors({
